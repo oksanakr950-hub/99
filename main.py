@@ -19,6 +19,7 @@
 
 
 import requests
+
 rpl = []
 response = requests.get("https://coinmarketcap.com/")
 # print(response.text)
